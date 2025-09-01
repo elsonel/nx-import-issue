@@ -8,6 +8,9 @@
     },
     {
       "path": "./apps/app"
+    },
+    {
+      "path": "./packages/test-lib"
     }
   ]
 }

@@ -1,6 +1,8 @@
 import NxWelcome from './nx-welcome';
-
 import { Route, Routes, Link } from 'react-router-dom';
+import { testLib } from '@org/test-lib';
+
+testLib();
 
 export function App() {
   return (
